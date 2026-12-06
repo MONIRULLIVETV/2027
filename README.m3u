@@ -182,7 +182,14 @@ http://27.124.71.27/Sony_Aath/index.m3u8
 https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="41" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="756" tvg-name="Colors Bangla HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bengali_HD.png" group-title="JioTV+ | Bengali", COLORS.BANGLA.HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/344/master.m3u8
 http://live.balajibroadband.com:3500/live/756.m3u8
+http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/25088.m3u8
+#http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sboxcast
+#http://103.135.253.32:8080/COLORS-BANGLA-HD/index.m3u8
+http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=dsgdfgsdfgasf
+
 
 #EXTINF:-1 tvg-chno="42" tvg-id="enterr_10" tvg-logo="http://monirul.bro.bd/assets/images/ENTERR 101745044330.png" group-title="Bangla",ENTERR.10.BANGLA
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
