@@ -10,72 +10,55 @@ https://raw.githubusercontent.com/MONIRULLIVETV/2026/refs/heads/main/MONIRUL_LIV
 http://103.238.115.159:8080/111/video.m3u8?token=ZIBOPLAYVS
 https://drk6xq0vhn.gpcdn.net/hls/btv_720/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="3" tvg-id="7c5fee98-96e2-43df-95f4-ae8ded8e9efe" tvg-name="BTV CTG" tvg-logo="https://s3.aynaott.com/storage/20e835171a2d078ca6c678fc95bd4bbd" group-title="Bangla",BTV.CHATTOGRAM
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8?e=1781708095&u=f54c14f5-0c1d-4106-885c-3bcd7626f69f&token=7377f7bab9e2e5f62698a765ec325756
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="4" tvg-id="atn_bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0f/ATN_Bangla.png" group-title="Bangla",ATN.BANGLA.HD
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="5" tvg-id="channel_i" tvg-logo="http://monirul.bro.bd/assets/images/CHANNEL I1745044237.png" group-title="Bangla",CHANNEL.I.HD
 https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="6" tvg-id="b3f0df76-15ba-4ede-a7de-bbaaf23a630e" tvg-name="ETV" tvg-logo="https://s3.aynaott.com/storage/d805cf57543080b49de8a2621cd54da4" group-title="Channels",EKUSHEY.TV.HD
 https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="7" tvg-id="1a2c8ec3-61d5-4355-80e2-fc3c9b178a0d" tvg-name="NTV" tvg-logo="https://s3.aynaott.com/storage/73c39182782a201338070c2f4429e449" group-title="Recorded TV",NTV.HD
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="8" tvg-id="70e97db9-5a9e-4642-874e-af3d30ba9925" tvg-name="RTV" tvg-logo="https://s3.aynaott.com/storage/fd634ca672c8294f109225ca42d20991" group-title="Recorded TV",RTV.HD
 https://tvsen5.aynaott.com/RtvHD/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="9" tvg-name="boishakhitv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0uWrO_3qX3hj7I2kpPiVhKpuASKJ_u5PxDTq5VoRAuQ&s" group-title="All-In-One~ENT🧩",BOISHAKI.TV.HD
 https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="10" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1781163068414.png" group-title="News",CHANNEL .1⁴ᴷ
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8
 http://103.238.115.159:8080/onebd/video.m3u8?token=ZIBOPLAYVS
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="11" tvg-logo="https://otapp.store/uploads/tv_image/sm/desh-tv.png" group-title="SM_IPTV",DESH.TV.HD
 https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="12" tvg-logo="https://i.imgur.com/bahWhBG.png" group-title="BANGLADESH",MY.TV.HD
 https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8?e=1782759193&u=f54c14f5-0c1d-4106-885c-3bcd7626f69f&token=e8e7c85b8e5634c0d9caf3292f553982
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="13" tvg-id="atn_news" tvg-logo="http://monirul.bro.bd/assets/images/ATN NEWS1745045113.png" group-title="Bangla",ATN.NEWS.HD
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="14" tvg-id="21e75798-3b6a-4214-9d93-b3fecaa4e700" tvg-name="Bangla Vision" tvg-logo="https://s3.aynaott.com/storage/e86c14566b4d5b6dd68ac37dce4f6043" group-title="Recorded TV",BANGLA.VISION.HD
 https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="15" tvg-logo="https://otapp.store/uploads/tv_image/sm/bijoy-tv.png" group-title="SM_IPTV",BIJOY.TV.HD
 https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="16" tvg-id="somoy_tv" tvg-logo="http://monirul.bro.bd/assets/images/SOMOY TV1745044149.png" group-title="Bangla",SOMOY.TV
 https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="17" tvg-id="independent_tv" tvg-logo="http://monirul.bro.bd/assets/images/INDEPENDENT TV1745044077.png" group-title="Bangla",INDEPENDENT.TV
 https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="18" tvg-id="maasranga_hd" tvg-logo="http://monirul.bro.bd/assets/images/MAASRANGA HD1745044117.png" group-title="Bangla",MAASRANGA.HD
 https://mtv.sunplex.live/MAASRANGA/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="19" tvg-id="channel_24" tvg-logo="http://monirul.bro.bd/assets/images/CHANNEL 241745044263.png" group-title="Bangla",CHANNEL.24.HD
 #https://tvsen6.aynaott.com/YrVDF8gujkdh/tracks-v1/mono.ts.m3u8
@@ -89,97 +72,76 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 https://box.bbaria.net/Channel9/tracks-v1a1/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel9hd.stream/tracks-v1a1/mono.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="21" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Ananda%20TV.webp" group-title="SM_IPTV",ANANDA.TV
 https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="22" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Mohona%20TV.webp" group-title="SM_IPTV",MOHONA.TV.HD
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="23" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Rajdhani.webp" group-title="SM_IPTV",RAJDHANI .TV.HD
 https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="24" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nexus%20Television.webp" group-title="SM_IPTV",NEXUS.TV
 https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="25" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/500px-T_Sports_logo.svg.png" group-title="T.Sports",T.SPORTS.HD
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 http://103.209.196.22:84/feed1001/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="26" tvg-id="gtv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Gazi%20TV.webp" group-title="Bangla",GTV.HD
 #http://103.135.253.32:8080/Gazi-TV/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/gazibdz.stream/tracks-v1a1/mono.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
-
 
 #EXTINF:-1 tvg-chno="27" tvg-id="ekattor_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Ekattor%20TV.webp" group-title="Bangla",EKATTOR.TV.HD
 #http://103.135.253.32:8080/Ekattor-TV/index.m3u8
 https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="28" tvg-id="asiah_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Asian%20TV.webp" group-title="Bangla",ASIAN.TV.HD
 https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8?e=1782759193&u=f54c14f5-0c1d-4106-885c-3bcd7626f69f&token=443b4a26dc6a41e25431b578d006af43
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="29" tvg-id="d07563b0-7580-4cbd-a7c9-e67535c0164a" tvg-name="SA TV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SATV.webp" group-title="Channels",SA.TV.HD
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8?e=1782759193&u=f54c14f5-0c1d-4106-885c-3bcd7626f69f&token=faa7bc1d2779ec18df93f4493afa3192
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="30" tvg-id="nagorik" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Nagorik.webp" group-title="Bangla",NAGORIK.TV 
 https://box.bbaria.net:8083/Nagorik_TV/video.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="31" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Jamuna%20TV.webp" group-title="SM_IPTV",JAMUNA.TV 
 #http://103.135.253.32:8080/Jamuna-TV/index.m3u8
 https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="32"  tvg-id="0be12af9-e713-4c65-b4ed-b735793a0418" tvg-name="Deepto TV" tvg-logo="https://imglink.cc/cdn/2ODX-FAGY4.png" group-title="Recorded TV",DEEPTO.TV.HD
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="33" tvg-id="dbc_news" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/DBC%20News.webp" group-title="Bangla",DBC.NEWS
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="34" tvg-id="news24hd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/News%2024%20HD.webp" group-title="Bangla",NEWS.24.HD
 #http://103.135.253.32:8080/News-24/index.m3u8
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="35" tvg-id="addb7014-1d2e-41d8-982d-7cafbdc48770" tvg-name="Bangla TV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Bangla%20TV.webp?raw=true" group-title="Channels", BANGLA.TV.HD
 https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="36" tvg-id="duranta_tv" tvg-logo="http://monirul.bro.bd/assets/images/DURANTA TV1745043400.png" group-title="Kids",DURANTA.TV
 http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="37" tvg-id="202995ff-6d89-4f7e-9bcb-ab36cf530a17" tvg-name="Quran" tvg-logo="https://s3.aynaott.com/storage/35088d7015b1509b2c9cbc94503d5a6e" group-title="Religious",QURAN.TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
 
 #EXTINF:-1 tvg-chno="38" group-logo="https://i.postimg.cc/mk41wvy1/Jio-TV.jpg" tvg-id="317" group-title="JioTV | Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Jalsha_HD.png",Star.Jalsha.HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="39" tvg-id="9504796" tvg-name="Zee Bangla HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/dd74c3cd17ff4baca804bce74b811384/version/0" group-title="Entertainment",Zee.Bangla.HD
 #http://103.114.11.37:8081/ZEE-Bangla/index.m3u8?token=dsgdfgsdfgasf
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="40" tvg-id="Sony-Aath" group-title="Sony Liv | STREAMX" group-logo="https://i.postimg.cc/WztjDJSc/Sony-Liv-(1).jpg" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20AATH.png",SONY.AATH
 http://27.124.71.27/Sony_Aath/index.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="41" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="756" tvg-name="Colors Bangla HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bengali_HD.png" group-title="JioTV+ | Bengali", COLORS.BANGLA.HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
@@ -193,14 +155,12 @@ http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=dsgdfgsdfgasf
 
 #EXTINF:-1 tvg-chno="42" tvg-id="enterr_10" tvg-logo="http://monirul.bro.bd/assets/images/ENTERR 101745044330.png" group-title="Bangla",ENTERR.10.BANGLA
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=01f7b9f7bf7e425f86d6dfd478390e3f:5fde68100a7856d055038236ffc7c84a
 #EXTINF:-1 tvg-chno="43" tvg-id="194388" tvg-language="Bengali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Bangla.png" group-title="Bangla",SUN.BANGLA
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/1478/master.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="44" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="457" tvg-name="Jalsha Movies HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsa_Movies_HD.png" group-title="JioTV+ | Bengali",Jalsha Movies HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
@@ -209,23 +169,19 @@ http://103.17.193.159:5001/live/457.m3u8
 http://mag.diamondtv.one:80/live/unur/rtdVDBNG2z/25090.m3u8
 http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8
 http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sboxcast
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 tvg-chno="45" group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-id="1120" tvg-name="Jalsha Movies 2.0" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Jalsha_Movies.png" group-title="JioTV+ | Bengali",Jalsha Movies 2.0
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/1069/master.m3u8
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-chno="46" tvg-id="1657" tvg-name="Colors Bangla Cinema" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bangla_Cinema.png" group-title="JioTV+ | Bengali",Colors.Bangla.Cinema
 http://103.17.193.159:5001/live/1657.m3u8
 #https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sboxcast
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/PrLZryqH/Jio-TV.jpg" tvg-chno="47" tvg-id="3476" tvg-name="Zee Bangla Sonar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png" group-title="JioTV+ | Unknown",Zee.Bangla.Sonar
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/1537/master.m3u8
 https://playlist.nocablenetwork.workers.dev/stream/66.ts
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
-https://github.com/MONIRULLIVETV/2026/raw/refs/heads/main/NO_SIGNAL_video.mp4
