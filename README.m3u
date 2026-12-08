@@ -217,3 +217,15 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 #EXTINF:-1 tvg-chno="52" tvg-name="Ekhon Tv" tvg-logo="https://i.postimg.cc/SNnz9nWH/Ekhon-Logo.png" group-title="All-In-One~ENT🧩",Ekhon Tv
 https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
+
+#EXTINF:-1 tvg-chno="53" tvg-logo="https://imgur.com/79g2kMA.png" group-title="BANGLADESH",Matribhumi TV
+https://live.playmax.live/matribhumi/index.m3u8
+
+#EXTINF:-1 tvg-chno="54" tvg-name="SANANDA TV" tvg-logo="" group-title="BANGLADESH",SANANDA TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-chno="55" tvg-name="Movie Bangla" tvg-logo="https://github.com/sonamul4545/Channel_logo-s/blob/main/Movie%20Bangla.jpg?raw=true" group-title="Bangla🇧🇩",Movie Bangla
+http://alvetv.com/moviebanglatv/8080/index.m3u8
+
+#EXTINF:-1 tvg-chno="56" tvg-logo="" tvg-name="ALL TIME MOVIES" group-title="FreeTV",DOYEL TV
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
