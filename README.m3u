@@ -1,11 +1,6 @@
 MONIRUL LIVE IPTV 
 SHILAIDAHA BAZAR - KUMARKHALI - KUSHTIA
 
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/MONIRULLIVETV/2026/refs/heads/main/file_00000000948881faacfcd720155842b5.png" tvg-name="MONIRUL LIVE TV" group-title="MONIRUL IPTV",MONIRUL LIVE TV
-https://raw.githubusercontent.com/MONIRULLIVETV/2026/refs/heads/main/MONIRUL_LIVE_TV_TikTok_FullScreen_NoLyrics.mp4
-
-
 #EXTINF:-1 tvg-chno="2" tvg-id="btvhd" tvg-name="BTV.HD" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/BTV.webp" group-title="Bangla",BTV.HD
 #http://103.238.115.159:8080/111/video.m3u8?token=ZIBOPLAYVS
 https://drk6xq0vhn.gpcdn.net/hls/btv_720/index.m3u8
