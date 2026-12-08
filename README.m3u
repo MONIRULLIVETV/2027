@@ -7,7 +7,7 @@
 #EXTM3U url-tvg="https://m3u-iptv.github.io/iptv/epg.xml.gz"
 
 
-#EXTINF:-1 tvg-chno="2" tvg-id="btvhd" tvg-name="BTV.HD" tvg-logo="https://raw.githubusercontent.com/MONIRULLIVETV/2027/main/file_00000000ceb48211a98fd6610d83f6a2.png" group-title="Bangla",BTV.HD
+#EXTINF:-1 tvg-chno="2" tvg-id="btvhd" tvg-name="BTV.HD" tvg-logo=https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/BTV.webp group-title="Bangla",BTV.HD
 #http://103.238.115.159:8080/111/video.m3u8?token=ZIBOPLAYVS
 https://drk6xq0vhn.gpcdn.net/hls/btv_720/index.m3u8
 #http://sm-monirul.top/ak/live.php?id=btv&sm=.m3u8
