@@ -200,3 +200,20 @@ http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sbox
 http://cdn.pishow.tv/live/1537/master.m3u8
 https://playlist.nocablenetwork.workers.dev/stream/66.ts
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/ColorsHD.m3u8
+
+#EXTINF:-1 tvg-chno="48" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KHUSHBOO_BANGLA/images/LOGO_HD/image.png" group-title="India",Khushboo Bangla
+https://cdn.pishow.tv/ott/live/1473/master.m3u8
+
+#EXTINF:-1 tvg-chno="49" tvg-id="global_tv" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Global%20Television.webp" group-title="Bangla",Global TV
+https://tvsen6.aynaott.com/y0q9eFAuquAfgjxdfhdhh/index.m3u8
+http://116.204.149.16/globaltv/index.m3u8
+
+#EXTINF:-1 tvg-chno="50" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/Channel%20S.webp" group-title="BANGLADESH",Channel S
+https://app.ncare.live/live-orgin/channels.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="51" group-title="News" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/ba/Star_News_Bangladesh_Old_Logo_Horizontal.svg/revision/latest/scale-to-width-down/340?cb=20260202200847",Star News
+https://drk6xq0vhn.gpcdn.net/hls/star_news_hd_720/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/starnewsbd.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="52" tvg-name="Ekhon Tv" tvg-logo="https://i.postimg.cc/SNnz9nWH/Ekhon-Logo.png" group-title="All-In-One~ENT🧩",Ekhon Tv
+https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
