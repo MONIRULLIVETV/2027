@@ -224,11 +224,67 @@ https://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-chno="54" tvg-name="Movie Bangla" tvg-logo="https://github.com/sonamul4545/Channel_logo-s/blob/main/Movie%20Bangla.jpg?raw=true" group-title="Bangla🇧🇩",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 
-#EXTINF:-1, Gan2TV
-https://fta.ektv.in/live/379/master.m3u8
+#EXTINF:-1 tvg-chno="55" tvg-id="AakaashAath.in@SD" tvg-name="Aakaash Aath" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/aakaash-aath.png" channel-id="AakaashAath.in@SD" tvg-country="IN" tvg-language="ben" group-title="Review",Aakaash Aath
+https://cdn.pishow.tv/ott/live/969/master.m3u8
 
-#EXTINF:-1,Gan TV
-https://fta.ektv.in/live/378/master.m3u8
 
-#EXTINF:-1, NEWS 21 TV
-https://fta.ektv.in/live/709/master.m3u8
+#EXTINF:-1 tvg-chno="56" tvg-id="141" tvg-name="SRK TV" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/SRK.webp?raw=true" group-title="Entertainment",SRK TV
+https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+
+
+#EXTINF:-1 tvg-chno="57" tvg-name="Discovery Channel" tvg-logo="https://otapp.store/uploads/tv_image/sm/discovery-channel-bengali.png" group-title="SM_IPTV",Discovery Channel
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1101/master.m3u8
+http://103.17.193.159:5001/live/3428.m3u8
+http://live.balajibroadband.com:3500/live/3428.m3u8
+#http://103.135.253.32:8080/DISCOVERY/tracks-v1a1/mono.m3u8
+#http://103.185.24.134:3001/Discovery/index.m3u8
+
+#EXTINF:-1 tvg-chno="58" tvg-id="3451" tvg-name="Animal Planet HD Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AnimalPlanetHDHin.png" group-title="JioTV+ | Unknown",Animal Planet HD Hindi
+https://login.bheem.tv/bpk-tv/22052/output/index.mpd
+
+#EXTINF:-1 tvg-chno="59" tvg-id="SONY-BBC-EarthHD.in" tvg-name="Sony BBC Earth HD" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SBBCE_LOGO_NEW_PNG.png" group-title="Sony Liv | STREAMX",Sony BBC Earth HD
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/339/master.m3u8
+https://techandeat.online/sliv/stream.m3u8?id=1000009252|Referer=https://techandeat.online/
+http://103.185.24.134:3001/SONY-BBC/index.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-chno="6" tvg-name="SANANDA TV" tvg-logo="" group-title="Entertainment",SANANDA TV (Jago BD)
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/tracks-v1a1/mono.m3u8
+
+
+#EXTINF:-1 tvg-chno="7" tvg-name="SANANDA TV" tvg-logo="" group-title="Entertainment",SANANDA TV
+http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8
+
+
+
+#EXTINF:-1 tvg-chno="8" tvg-name="TEN PRIME" tvg-logo="" group-title="All-In-One~ENT🧩",TEN PRIME
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8
+
+
+
+#EXTINF:-1 tvg-chno="9" tvg-id="AamarBangla.in" tvg-name="Amar Bangla Digital" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="AamarBangla.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Amar Bangla Digital
+http://115.187.41.216:8080/hls/amarbangla/index.m
+
+
+#EXTINF:-1 tvg-chno="10" tvg-id="AmarBanglaDigital.in" tvg-name="Amar Bangla Digital" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla-digital.png" channel-id="AmarBanglaDigital.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Amar Bangla Digital
+http://115.187.41.216:8080/hls/amardigital/index.m3u8
+
+#EXTINF:-1 tvg-chno="11" tvg-id="amarbangla.bd" tvg-name="Amar Bangla Ind" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="amarbangla.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Amar Bangla Ind
+http://103.172.152.218:8086/0.ts
