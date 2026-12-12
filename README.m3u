@@ -291,7 +291,4 @@ https://fta.ektv.in/live/709/master.m3u8
 http://103.172.152.218:8086/0.ts
 
 #EXTINF:-1tvg Bangla song
-EXTINF:-1 tvg-chno="9" tvg-id="AamarBangla.in" tvg-name="Amar Bangla Digital" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="AamarBangla.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Amar Bangla 
-https://fta.ektv.in/live/379/master.m3u8
 https://fta.ektv.in/live/378/master.m3u8
-https://fta.ektv.in/live/709/master.m3u8
