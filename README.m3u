@@ -1,11 +1,6 @@
 # MONIRUL LIVE IPTV
 # SHILAIDAHA BAZAR - KUMARKHALI - KUSHTIA
 #EXTM3U 
-#EXTM3U x-tvg-url="https://sflex.fun/content-jiotvplus.media.jio/metadata/v2/livechannels/epg.xml.gz
-#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-#EXTM3U url-tvg="https://rokon-iptv.pages.dev/epg.xml.gz"
-#EXTM3U url-tvg="https://m3u-iptv.github.io/iptv/epg.xml.gz"
-
 
 #EXTINF:-1 tvg-chno="1" tvg-id="btvhd" tvg-logo="https://cdn.jsdelivr.net/gh/television-app/TeleVision-Assets@main/BTV.webp" group-title="Bangla",BTV.HD
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
