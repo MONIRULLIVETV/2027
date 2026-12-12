@@ -283,12 +283,9 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 http://115.187.41.216:8080/hls/amardigital/index.m3u8
 
 #EXTINF:-1 tvg-chno="9" tvg-id="AamarBangla.in" tvg-name="Amar Bangla Digital" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="AamarBangla.in" tvg-country="IN" tvg-language="ben" group-title="Indian Bangla",Amar Bangla 
-https://fta.ektv.in/live/379/master.m3u8
 https://fta.ektv.in/live/378/master.m3u8
 https://fta.ektv.in/live/709/master.m3u8
 
 #EXTINF:-1 tvg-chno="11" tvg-id="amarbangla.bd" tvg-name="Amar Bangla Ind" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/amar-bangla.png" channel-id="amarbangla.bd" tvg-country="BD" tvg-language="ben" group-title="Review",Amar Bangla Ind
 http://103.172.152.218:8086/0.ts
 
-#EXTINF:-1tvg Bangla song
-https://fta.ektv.in/live/378/master.m3u8
